@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "godot-mcp": {
+      "command": "/path/to/godot-mcp/venv/bin/python",
+      "args": ["/path/to/godot-mcp/godot_mcp_server.py"]
+    },
+    "godot-image-gen": {
+      "command": "/path/to/godot-image-gen/venv/bin/python",
+      "args": ["/path/to/godot-image-gen/image_gen_server.py"]
+    }
+  }
+}
